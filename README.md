@@ -35,7 +35,7 @@ Rust · SQLite · MCP · Linux, WSL and macOS · AGPL-3.0 ·
 [Latest release](https://github.com/daefery/ravnori/releases/latest) ·
 [Docs](https://daefery.github.io/ravnori/)
 
-### 📝 New: [Lariksa](https://github.com/daefery/lariksa)
+### 📝 [Lariksa](https://github.com/daefery/lariksa)
 
 **Meeting notes that never leave your laptop.** Record any Meet, Zoom or Teams call on
 Windows. When you hang up, Lariksa writes the transcript and the minutes with Whisper and a
@@ -48,6 +48,14 @@ Works in Indonesian and English.
 
 Rust · Tauri · whisper.cpp · llama.cpp · SQLite · Windows 10 and 11 · Apache-2.0 ·
 [Latest release](https://github.com/daefery/lariksa/releases/latest)
+
+### 📄 New: [PenaDF](https://github.com/daefery/penadf)
+
+**A small, offline PDF app for Windows.** Open PDFs in tabs, then sign, comment, fill forms,
+reorder and merge pages, compare two versions line by line, or lock a file with a password.
+Everything happens on your PC: no account, nothing uploaded. About 16 MB installed.
+
+Rust · PDFium · Windows 10 and 11 · Apache-2.0
 
 ### 🤝 Open source contributions
 
@@ -69,6 +77,6 @@ Rust · Tauri · whisper.cpp · llama.cpp · SQLite · Windows 10 and 11 · Apac
 
 `TypeScript` `Rust` `Python` `PHP` `React` `Next.js` `Node.js` `Django`
 `React Native` `SwiftUI` `Kotlin` `PostgreSQL` `SQLite` `Supabase`
-`Tauri` `AWS Bedrock` `MCP` `Docker` `CI/CD`
+`Tauri` `PDFium` `AWS Bedrock` `MCP` `Docker` `CI/CD`
 
 <p align="center"><i>Open to remote roles in application and AI systems design.</i></p>
