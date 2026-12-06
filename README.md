@@ -57,6 +57,13 @@ Everything happens on your PC: no account, nothing uploaded. About 16 MB install
 
 Rust · PDFium · Windows 10 and 11 · Apache-2.0
 
+### 🏁 Research and competition
+
+| | What | Result |
+|---|---|---|
+| **[Agenthon 2026](https://www.agenthon.net/2026/results/#lb-panel-t3)**, Track 3: Simulation | NeurIPS 2026 Competition Track on verifiable AI for quantitative finance: a faster ABIDES-compatible market simulator that keeps its matching-engine semantics. Team Warkop PuteraPrakoso, with Bramantya Farid Prakoso | **11th of 55 teams** in the Final, Nov 2026 |
+| **Per-Outcome Baseline Normalization Makes Proper Forecast Scores Improper** | Workshop paper with Bramantya Farid Prakoso | Accepted poster, Agenthon 2026 workshop at NeurIPS 2026 (non-archival) |
+
 ### 🤝 Open source contributions
 
 | Project | Change | Status |
